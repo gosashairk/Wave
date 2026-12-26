@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.wave.music'
+ compileSdk 35
+ defaultConfig { applicationId 'com.wave.music'; minSdk 26; targetSdk 28; versionCode 44; versionName '0.44' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
